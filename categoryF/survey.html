@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey</title>
+  <script>
+    function calculateScore() {
+      const q1 = parseInt(document.getElementById("q1").value) || 0;
+      const q2 = document.getElementById("q2").checked ? 10 : 0;
+      const q3 = parseInt(document.querySelector("input[name='q3']:checked")?.value || 0);
+      const score = q1 + q2 + q3;
+      document.getElementById("result").value = score;
+      document.getElementById("progress").value = 100;
+    }
+  </script>
+</head>
+<body>
+
+  <h1>User Satisfaction Survey</h1>
+
+  <form oninput="calculateScore()">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="q1">Rate your experience (0-10):</label><br>
+    <input type="number" id="q1" name="q1" min="0" max="10"><br><br>
+
+    <label><input type="checkbox" id="q2" name="newsletter"> Subscribe to newsletter</label><br><br>
+
+    <p>Would you recommend us?</p>
+    <label><input type="radio" name="q3" value="10"> Yes</label><br>
+    <label><input type="radio" name="q3" value="0"> No</label><br><br>
+
+    <label for="satisfaction">Satisfaction Level:</label><br>
+    <meter id="satisfaction" value="0.7" min="0" max="1">70%</meter><br><br>
+
+    <label>Form Completion Progress:</label><br>
+    <progress id="progress" value="0" max="100"></progress><br><br>
+
+    <label for="result">Your Score:</label><br>
+    <output id="result">0</output><br><br>
+
+    <button type="submit">Submit Survey</button>
+  </form>
+
+</body>
+</html>

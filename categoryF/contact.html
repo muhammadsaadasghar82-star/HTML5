@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+</head>
+<body>
+
+  <h1>Contact Us</h1>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="phone">Phone:</label><br>
+      <input type="tel" id="phone" name="phone" required><br><br>
+
+      <label for="city">City:</label><br>
+      <input list="cities" id="city" name="city">
+      <datalist id="cities">
+        <option value="New York">
+        <option value="Los Angeles">
+        <option value="Chicago">
+        <option value="Houston">
+        <option value="Miami">
+      </datalist><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Message Details</legend>
+
+      <label for="subject">Subject:</label><br>
+      <select id="subject" name="subject">
+        <option value="general">General Inquiry</option>
+        <option value="support">Support</option>
+        <option value="feedback">Feedback</option>
+        <option value="other">Other</option>
+      </select><br><br>
+
+      <label for="message">Message:</label><br>
+      <textarea id="message" name="message" rows="6" cols="40" required></textarea><br><br>
+    </fieldset>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weekly Class Timetable</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+        }
+        th, td {
+            border: 1px solid #999;
+            padding: 10px;
+            text-align: center;
+        }
+        col.subject {
+            background-color: #f0f0f0;
+        }
+        caption {
+            font-weight: bold;
+            font-size: 1.5em;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>Weekly Class Timetable</caption>
+        
+        <colgroup>
+            <col class="subject">
+            <col span="5">
+        </colgroup>
+
+        <thead>
+            <tr>
+                <th scope="col">Subject</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">Wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">Math</th>
+                <td>9:00 AM</td>
+                <td>—</td>
+                <td>9:00 AM</td>
+                <td>—</td>
+                <td>9:00 AM</td>
+            </tr>
+            <tr>
+                <th scope="row">Science</th>
+                <td>10:00 AM</td>
+                <td>10:00 AM</td>
+                <td>—</td>
+                <td>10:00 AM</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <th scope="row">English</th>
+                <td>—</td>
+                <td rowspan="2">11:00 AM</td> <!-- rowspan merge -->
+                <td>—</td>
+                <td>11:00 AM</td>
+                <td>11:00 AM</td>
+            </tr>
+            <tr>
+                <th scope="row">History</th>
+                <td>12:00 PM</td>
+                <!-- Merged cell above -->
+                <td>12:00 PM</td>
+                <td>—</td>
+                <td>—</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="6">Note: All times are in local time (GMT+1).</td>
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>
+Let me know if you’d like these files zipped up or want help adding styling, accessibility features, or linking them together!
+
+
+
+

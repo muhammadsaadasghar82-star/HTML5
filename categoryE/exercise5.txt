@@ -1,0 +1,11 @@
+Exercise 1
+• Create 'links.html' with: an internal fragment link, an external link in a new tab (rel="noopener"), and a 
+downloadable link. 
+• Add an image with meaningful alt text.
+• Wrap the image in <figure> with a <figcaption>.
+
+
+• Exercise 2
+• Create 'media.html' with one <audio> and one <video> element. 
+• Provide at least one <source> for each and a <track> for the video.
+• Optionally include a client-side image map using <map>/<area>.

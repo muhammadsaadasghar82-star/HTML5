@@ -1,0 +1,7 @@
+• Exercise 1
+• Create 'faq.html' with at least five <details>/<summary> items.
+• Each item should contain a short paragraph answer.
+
+• Exercise 2
+• Create 'welcome.html' with a <dialog> opened by a button.
+• Include a form with method="dialog" and a Close button inside the dialog.

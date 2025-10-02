@@ -1,0 +1,11 @@
+• Exercise 1
+• Build 'contact.html' with a form that includes: <label>/<input> (email, tel), <textarea> for message, and 
+a <select> for subject.
+• Group related inputs with <fieldset>/<legend>. 
+• Add a <datalist> for city suggestions and a <button> to submit. 
+
+
+• Exercise 2
+• Build 'survey.html' using at least five different <input> types. 
+• Show a <meter> for satisfaction and a <progress> bar to indicate completion.
+• Use <output> to display a calculated score on inp
